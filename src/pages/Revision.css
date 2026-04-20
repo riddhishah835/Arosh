@@ -1,0 +1,85 @@
+
+
+.tail-calendar-wrapper .react-calendar {
+  width: 100%;
+  background: transparent;
+  border: none;
+  font-family: 'Inter', sans-serif;
+}
+
+.tail-calendar-wrapper .react-calendar__navigation {
+  margin-bottom: 2rem;
+}
+
+.tail-calendar-wrapper .react-calendar__navigation button {
+  color: #1f2937;
+  font-weight: 700;
+  font-size: 1.25rem;
+  min-width: 44px;
+  background: transparent;
+  border-radius: 1rem;
+  transition: all 0.2s;
+}
+
+.tail-calendar-wrapper .react-calendar__navigation button:hover {
+  background: #f3f4f6 !important;
+}
+
+.tail-calendar-wrapper .react-calendar__month-view__weekdays {
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+.tail-calendar-wrapper .react-calendar__month-view__weekdays abbr {
+  text-decoration: none;
+}
+
+.tail-calendar-wrapper .react-calendar__tile {
+  color: #334155;
+  padding: 1rem 0.5rem;
+  border-radius: 1rem;
+  position: relative;
+  transition: all 0.2s;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  font-weight: 500;
+  background: transparent;
+}
+
+.tail-calendar-wrapper .react-calendar__tile:hover {
+  background: #f8fafc !important;
+}
+
+.tail-calendar-wrapper .react-calendar__tile--active {
+  background: linear-gradient(135deg, #C4B5FD, #A7C7E7) !important;
+  color: white !important;
+  box-shadow: 0 0 15px rgba(196, 181, 253, 0.6), inset 0 0 5px rgba(255,255,255,0.5);
+  border-radius: 12px;
+  transform: scale(1.05);
+  font-weight: bold;
+}
+
+.tail-calendar-wrapper .react-calendar__tile--active .bg-softYellow {
+  background: white;
+}
+
+.tail-calendar-wrapper .react-calendar__tile--now {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+
+.tail-calendar-wrapper .react-calendar__tile--now.react-calendar__tile--active {
+  background: linear-gradient(135deg, #C4B5FD, #A7C7E7) !important;
+  color: white !important;
+  box-shadow: 0 0 15px rgba(196, 181, 253, 0.6), inset 0 0 5px rgba(255,255,255,0.5);
+  border: none;
+}
+
+.tail-calendar-wrapper .react-calendar__month-view__days__day--neighboringMonth {
+  color: #cbd5e1 !important;
+}
